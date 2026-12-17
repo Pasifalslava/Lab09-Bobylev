@@ -4,16 +4,14 @@ class Program
 {
     static void Main()
     {
-        int count = 0;
-
-        for (int i = 1; i <= 50; i++)
+        for (int row = 1; row <= 2; row++)
         {
-            if (i % 5 == 0)
+            for (int col = 1; col <= 10; col++)
             {
-                count++;
+                Console.Write("*");
             }
-        }
 
-        Console.WriteLine($"Количество чисел: {count}");
+            Console.WriteLine();
+        }
     }
 }
