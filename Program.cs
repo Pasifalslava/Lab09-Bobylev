@@ -14,6 +14,6 @@ class Program
             }
         }
 
-        Console.WriteLine($"Сумма чётных чисел от 1 до 20: {sum}");
+        Console.WriteLine($"Сумма чётных чисел: {sum}");
     }
 }
